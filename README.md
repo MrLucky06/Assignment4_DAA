@@ -163,12 +163,3 @@ To execute the project and run the algorithms on the datasets:
 
 mvn exec:java -Dexec.mainClass="Main"
 
-Notes
-
-Ensure that the datasets are properly formatted and placed in the /data/ directory.
-
-You can modify the GraphParser.java class to load other datasets if needed for additional tests.
-
-Acknowledgements
-
-This assignment is a part of the SE-2421 course. All algorithms and implementations are done in Java, utilizing DFS, BFS, and dynamic programming approaches.
